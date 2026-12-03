@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>SoPhy: Physically Plausible Video Generation via Self-Distillation</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="videos.css">
+  <link rel="icon" type="image/png" href="sophy-beret.png">
+</head>
+<body>
+
+ <header class="hero">
+  <h1><img src="sophy-beret.png" alt="" class="logo"><span class="name">SoPhy</span>: Physically Plausible Video Generation via Self-Distillation</h1>
+  <p class="authors">
+  <span><a href="https://scholar.google.com/citations?user=Zhz1F7UAAAAJ&hl=en" target="_blank" rel="noopener">Md Haider Zama</a>,</span>
+  <span><a href="https://daromog.github.io/" target="_blank" rel="noopener">David Romero</a>,</span>
+  <span><a href="https://salman-h-khan.github.io" target="_blank" rel="noopener">Salman Khan</a>,</span>
+  <span><a href="https://scholar.google.com/citations?hl=en&user=-9ifK0cAAAAJ" target="_blank" rel="noopener">Ivan Laptev</a>,</span>
+  <span><a href="https://fabvio.github.io/" target="_blank" rel="noopener">Fabio Pizzati</a></span>
+</p>
+  <p class="affiliation">Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)</p>
+  <nav class="links">
+  <a href="#">Paper</a>
+  <a href="#">Code</a>
+</nav>
+</header>
+
+  <main>
+    <section id="tldr">
+      <p class="tldr">
+        Video models produce more physically plausible motion when filling in between keyframes
+        than when generating on their own. SoPhy turns this into a training signal: a
+        keyframe-guided teacher, built from the same model, guides a student that never sees
+        those keyframes. This improves physical plausibility without an external teacher model.
+      </p>
+    </section>
+
+    <section id="teaser">
+      <video src="method.mp4" controls muted playsinline preload="metadata" style="width:100%; border-radius:8px"></video>
+    </section>
+
+    <section id="abstract">
+      <h2>Abstract</h2>
+      <p>
+        Video diffusion models can synthesize visually realistic scenes but often struggle to generate
+        physically plausible motion and interactions. Recent approaches address this limitation by
+        transferring knowledge from separately pretrained video understanding models. We investigate
+        whether useful physical guidance can instead be obtained from the generative model itself.
+        Our approach builds on a simple observation: conditioning a video model on sparse keyframes
+        improves the physical plausibility of the videos generated through interpolation. Motivated by
+        this property, we introduce SoPhy, a method for improving physical plausibility with
+        self-distillation. We first adapt a pretrained video diffusion model to keyframe interpolation
+        and use it as a teacher for a student without the additional keyframe information. By aligning
+        pairwise relations between their intermediate features, we transfer the physical plausibility
+        benefits of interpolation to video generation. We update the teacher through an exponential
+        moving average of the student to benefit from improved physical plausibility. Our experiments
+        demonstrate improved physical plausibility over representation alignment baselines using large
+        pretrained models.
+      </p>
+    </section>
+
+    <!-- Step 2: method overview figure -->
+     <section id="method">
+      <h2>Method Overview</h2>
+      <figure>
+        <img src="method.png" alt="SoPhy overview: a keyframe-conditioned teacher guides a student that sees no keyframes">
+        <figcaption>SoPhy training overview</figcaption>
+      </figure>
+      <p><strong>Stage 1: Interpolation teacher.</strong> We fine-tune a pretrained video diffusion model
+        to fill in the frames between sparse keyframes.</p>
+      <p><strong>Stage 2: Self-distillation.</strong> The student learns to match the teacher's pairwise
+        feature similarities without seeing the keyframes, while still learning to generate.
+        The teacher is updated as an exponential moving average of the student.</p>
+    </section>
+
+
+    <!-- Step 3: video comparisons -->
+     <section id="results" class="vc-section">
+      <h2>Video Comparisons</h2>
+      <div class="vc-all"></div>
+
+      <h3>Stock Videos</h3>
+      <div data-set="stock"></div>
+
+      <h3>Everyday Physics Prompts</h3>
+      <div data-set="t2v"></div>
+
+      <h3>Physics-IQ</h3>
+      <div data-set="physiq"></div>
+
+      <h3>PhyCo Test Set</h3>
+      <div data-set="phyco"></div>
+
+      <h3>VideoPhy</h3>
+      <div data-set="vp1"></div>
+
+      <h3>VideoPhy-2</h3>
+      <div data-set="vp2"></div>
+    </section>
+    
+
+    <!-- Step 4: BibTeX -->
+    <section id="bibtex">
+      <h2>BibTeX</h2>
+      <pre><code>@misc{zama2026sophy,
+      title  = {SoPhy: Physically Plausible Video Generation via Self-Distillation},
+      author = {Zama, Md Haider and Romero, David and Khan, Salman and Laptev, Ivan and Pizzati, Fabio},
+      year   = {2026}
+    }</code></pre>
+    </section>
+
+    </main>
+
+  <script src="videos-data.js"></script>
+  <script src="videos.js"></script>
+
+
+
+</body>
+</html>
+

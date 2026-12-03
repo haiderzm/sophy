@@ -1,0 +1,18 @@
+.vc-section { width: min(1100px, calc(100vw - 32px)); margin-left: 50%; transform: translateX(-50%); }
+.vc-section h3 { text-align: center; margin: 36px 0 8px; }
+.vc-row { margin: 28px 0; }
+.vc-row h4, .vc-prompt { text-align: center; margin: 0 0 8px; }
+.vc-prompt { font-style: italic; color: #636c76; }
+.vc-controls, .vc-all { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+.vc-controls button, .vc-all button {
+  padding: 5px 14px; border: 1px solid #d0d7de; border-radius: 999px; background: #fff; cursor: pointer;
+}
+.vc-controls button:hover, .vc-all button:hover { border-color: #1f5fbf; color: #1f5fbf; }
+.vc-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.vc-tile { margin: 0; min-width: 0; }
+.vc-tile video, .vc-missing { display: block; width: 100%; aspect-ratio: 832 / 480; background: #111; border-radius: 8px; }
+.vc-missing { color: #ccc; font-size: 12px; padding: 10px; overflow-wrap: anywhere; }
+.vc-tile figcaption { text-align: center; font-size: 0.9rem; margin-top: 4px; }
+.vc-tile.ours video { outline: 3px solid #1f5fbf; }
+.vc-tile.ours figcaption { color: #1f5fbf; font-weight: 700; }
+@media (max-width: 640px) { .vc-grid { grid-template-columns: repeat(2, 1fr); } }
