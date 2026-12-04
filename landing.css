@@ -9,6 +9,15 @@ section, #info { scroll-margin-top: 60px; }
   background: linear-gradient(135deg, #d6e8fa 0%, #e9f2fc 55%, #fdebdd 100%);
   color: #0f2742;
 }
+
+.landing { position: relative; }
+.lean { position: relative; display: inline-block; margin-top: 0.3em;
+        font-size: clamp(3.5rem, 12vw, 7.5rem); line-height: 1.05; }
+.lean .big { font-size: 1em; }
+/* .mascot { position: absolute; height: 1.42em; width: auto; left: -0.58em; top: -0.47em; z-index: 1; } */
+.mascot { position: absolute; height: 1.42em; width: auto; left: -0.51em; top: -0.42em; z-index: 1; }
+@media (max-width: 600px) { .lean { margin-left: 0.5em; } }
+
 .landing h1 { margin: 0; }
 .landing .big {
   display: block; font-size: clamp(3.5rem, 12vw, 7.5rem); line-height: 1.05; font-weight: 800;
