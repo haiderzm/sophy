@@ -7,25 +7,41 @@
   <title>SoPhy: Physically Plausible Video Generation via Self-Distillation</title>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="videos.css">
+  <link rel="stylesheet" href="landing.css">
   <link rel="icon" type="image/png" href="sophy-beret.png">
 </head>
 <body>
 
- <header class="hero">
-  <h1><img src="sophy-beret.png" alt="" class="logo"><span class="name">SoPhy</span>: Physically Plausible Video Generation via Self-Distillation</h1>
-  <p class="authors">
-  <span><a href="https://scholar.google.com/citations?user=Zhz1F7UAAAAJ&hl=en" target="_blank" rel="noopener">Md Haider Zama</a>,</span>
+ <nav class="topbar">
+    <a href="#top" class="brand">SoPhy</a>
+    <a href="#abstract">Abstract</a>
+    <a href="#method">Method</a>
+    <a href="#results">Comparisons</a>
+    <a href="#bibtex">BibTeX</a>
+  </nav>
+
+  <header class="landing" id="top">
+    <h1><span class="big">SoPhy</span>
+      <span class="full">Physically Plausible Video Generation via Self-Distillation</span></h1>
+      <p class="authors">
+  <span><a href="https://scholar.google.com/citations?user=Zhz1F7UAAAAJ&amp;hl=en" target="_blank" rel="noopener">Md Haider Zama</a>,</span>
   <span><a href="https://daromog.github.io/" target="_blank" rel="noopener">David Romero</a>,</span>
   <span><a href="https://salman-h-khan.github.io" target="_blank" rel="noopener">Salman Khan</a>,</span>
-  <span><a href="https://scholar.google.com/citations?hl=en&user=-9ifK0cAAAAJ" target="_blank" rel="noopener">Ivan Laptev</a>,</span>
+  <span><a href="https://scholar.google.com/citations?hl=en&amp;user=-9ifK0cAAAAJ" target="_blank" rel="noopener">Ivan Laptev</a>,</span>
   <span><a href="https://fabvio.github.io/" target="_blank" rel="noopener">Fabio Pizzati</a></span>
 </p>
   <p class="affiliation">Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)</p>
+    <p class="what">Teaching video models better physics, using their own ability to fill in between keyframes.</p>
+    <img class="anim" src="hero.svg" alt="Animation: a ball moves implausibly, then follows keyframes, then moves plausibly without them">
+    <a class="scroll" href="#info">Scroll to explore<span>↓</span></a>
+  </header>
+
+  <div class="hero meta" id="info">
   <nav class="links">
   <a href="#">Paper</a>
   <a href="#">Code</a>
 </nav>
-</header>
+</div>
 
   <main>
     <section id="tldr">
@@ -115,6 +131,7 @@
 
   <script src="videos-data.js"></script>
   <script src="videos.js"></script>
+  <script src="landing.js"></script>
 
 
 

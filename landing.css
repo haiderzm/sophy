@@ -1,0 +1,71 @@
+html { scroll-behavior: smooth; }
+section, #info { scroll-margin-top: 60px; }
+
+/* First screen: title, one line, animation */
+.landing {
+  min-height: 100vh; min-height: 100svh;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 18px; padding: 32px 20px 24px; text-align: center;
+  background: linear-gradient(135deg, #d6e8fa 0%, #e9f2fc 55%, #fdebdd 100%);
+  color: #0f2742;
+}
+.landing h1 { margin: 0; }
+.landing .big {
+  display: block; font-size: clamp(3.5rem, 12vw, 7.5rem); line-height: 1.05; font-weight: 800;
+  background: linear-gradient(90deg, #175f87, #e87034);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.landing .full { display: block; font-size: clamp(1.1rem, 2.6vw, 1.7rem); }
+.landing .what { max-width: 640px; margin: 0; font-size: clamp(1rem, 2vw, 1.2rem); color: #4a5a6a; }
+.landing .anim { width: min(760px, 100%); height: auto; }
+.scroll { color: #4a5a6a; text-decoration: none; font-size: 0.9rem; }
+.scroll span { display: block; font-size: 1.4rem; animation: nudge 1.6s ease-in-out infinite; }
+@keyframes nudge { 50% { transform: translateY(6px); } }
+
+/* Authors and buttons, under the first screen */
+.hero.meta { background: none; padding: 40px 20px 0; }
+.hero.meta .links a:hover { background: #e87034; }
+
+/* Navigation bar that appears after scrolling */
+.topbar {
+  position: fixed; inset: 0 0 auto 0; z-index: 20;
+  display: flex; justify-content: center; flex-wrap: wrap; gap: 4px 22px; padding: 10px 16px;
+  /* background: rgba(255, 255, 255, 0.92); backdrop-filter: blur(8px); */
+  background: rgba(255, 255, 255, 0.5);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 2px 12px rgba(15, 39, 66, 0.1);
+  transform: translateY(-110%); visibility: hidden; transition: 0.25s;
+}
+.topbar.show { transform: none; visibility: visible; }
+.topbar a { color: #0f2742; text-decoration: none; font-size: 0.95rem; }
+.topbar a:hover { color: #e87034; }
+.topbar .brand { font-weight: 800; color: #c4561c; }
+
+/* Sections fade in. Uses "translate" so the wide video section stays centred */
+.reveal { opacity: 0; translate: 0 24px; transition: opacity 0.6s, translate 0.6s; }
+.reveal.visible { opacity: 1; translate: 0 0; }
+
+#bibtex { position: relative; }
+.copy {
+  position: absolute; top: 24px; right: 24px; padding: 5px 14px; cursor: pointer;
+  border: 1px solid #d0d7de; border-radius: 999px; background: #fff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .scroll span { animation: none; }
+  .reveal { opacity: 1; translate: none; transition: none; }
+}
+
+.hero.meta .links a { background: #e87034; color: #fff; }
+.hero.meta .links a:hover { background: #0f2742; }
+
+/* Keep the BibTeX block inside the screen on phones */
+#bibtex pre { background: #f3f6fb; padding: 16px; border-radius: 10px; overflow-x: auto; font-size: 0.85rem; }
+
+.landing .authors { margin: 0; font-size: 1.1rem; }
+.landing .authors span { display: inline-block; margin: 0 4px; }
+.landing .authors a { color: #175f87; text-decoration: none; }
+.landing .authors a:hover { text-decoration: underline; }
+.landing .affiliation { margin: -10px 0 0; color: #4a5a6a; }
