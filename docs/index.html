@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <title>SoPhy: Physically Plausible Video Generation via Self-Distillation</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="videos.css">
-  <link rel="stylesheet" href="landing.css">
-  <link rel="icon" type="image/png" href="sophy-beret.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/videos.css">
+  <link rel="stylesheet" href="css/landing.css">
+  <link rel="icon" type="image/png" href="assets/images/sophy-beret.png">
 </head>
 <body>
 
@@ -25,7 +25,7 @@
     <!-- <h1><span class="big">SoPhy</span>
       <span class="full">Physically Plausible Video Generation via Self-Distillation</span></h1> -->
     <h1>
-      <span class="lean"><img class="mascot" src="mascot.svg" alt=""><span class="big">SoPhy</span></span>
+      <span class="lean"><img class="mascot" src="assets/images/mascot.svg" alt=""><span class="big">SoPhy</span></span>
       <span class="full">Physically Plausible Video Generation via Self-Distillation</span>
     </h1>
       <p class="authors">
@@ -37,14 +37,14 @@
 </p>
   <p class="affiliation">Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)</p>
     <p class="what">Teaching video models better physics, using their own ability to fill in between keyframes.</p>
-    <img class="anim" src="hero.svg" alt="Animation: a ball moves implausibly, then follows keyframes, then moves plausibly without them">
+    <img class="anim" src="assets/images/hero.svg" alt="Animation: a ball moves implausibly, then follows keyframes, then moves plausibly without them">
     <a class="scroll" href="#info">Scroll to explore<span>↓</span></a>
   </header>
 
   <div class="hero meta" id="info">
   <nav class="links">
-  <a href="#">Paper</a>
-  <a href="#">Code</a>
+  <a href="https://arxiv.org/abs/2612.17344" target="_blank" rel="noopener">Paper</a>
+  <a href="https://github.com/haiderzm/sophy" target="_blank" rel="noopener">Code</a>
 </nav>
 </div>
 
@@ -59,7 +59,7 @@
     </section>
 
     <section id="teaser">
-      <video src="method.mp4" controls muted playsinline preload="metadata" style="width:100%; border-radius:8px"></video>
+      <video src="assets/videos/method.mp4" controls muted playsinline preload="metadata" style="width:100%; border-radius:8px"></video>
     </section>
 
     <section id="abstract">
@@ -86,7 +86,7 @@
      <section id="method">
       <h2>Method Overview</h2>
       <figure>
-        <img src="method.png" alt="SoPhy overview: a keyframe-conditioned teacher guides a student that sees no keyframes">
+        <img src="assets/images/method.png" alt="SoPhy overview: a keyframe-conditioned teacher guides a student that sees no keyframes">
         <figcaption>SoPhy training overview</figcaption>
       </figure>
       <p><strong>Stage 1: Interpolation teacher.</strong> We fine-tune a pretrained video diffusion model
@@ -102,7 +102,7 @@
       <h2>Video Comparisons</h2>
       <div class="vc-all"></div>
 
-      <h3>Stock Videos</h3>
+      <h3>Real-World Images</h3>
       <div data-set="stock"></div>
 
       <h3>Everyday Physics Prompts</h3>
@@ -126,17 +126,21 @@
     <section id="bibtex">
       <h2>BibTeX</h2>
       <pre><code>@misc{zama2026sophy,
-      title  = {SoPhy: Physically Plausible Video Generation via Self-Distillation},
-      author = {Zama, Md Haider and Romero, David and Khan, Salman and Laptev, Ivan and Pizzati, Fabio},
-      year   = {2026}
+      title         = {SoPhy: Physically Plausible Video Generation via Self-Distillation},
+      author        = {Md Haider Zama and David Romero and Salman Khan and Ivan Laptev and Fabio Pizzati},
+      year          = {2026},
+      eprint        = {2612.17344},
+      archivePrefix = {arXiv},
+      primaryClass  = {cs.CV},
+      url           = {https://arxiv.org/abs/2612.17344}
     }</code></pre>
     </section>
 
     </main>
 
-  <script src="videos-data.js"></script>
-  <script src="videos.js"></script>
-  <script src="landing.js"></script>
+  <script src="js/videos-data.js"></script>
+  <script src="js/videos.js"></script>
+  <script src="js/landing.js"></script>
 
 
 

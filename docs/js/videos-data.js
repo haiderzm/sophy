@@ -7,27 +7,27 @@ const VIDEO_DATA = [
   "videos": [
    [
     "Ground truth",
-    "physics_iq/case0012_all/0_gt.mp4"
+    "assets/videos/physics_iq/case0012_all/0_gt.mp4"
    ],
    [
     "Pre-trained",
-    "physics_iq/case0012_all/1_pretrained.mp4"
+    "assets/videos/physics_iq/case0012_all/1_pretrained.mp4"
    ],
    [
     "SFT",
-    "physics_iq/case0012_all/2_flowonly_3500.mp4"
+    "assets/videos/physics_iq/case0012_all/2_flowonly_3500.mp4"
    ],
    [
     "VideoREPA w/ VideoMAE",
-    "physics_iq/case0012_all/3_videomae_3250.mp4"
+    "assets/videos/physics_iq/case0012_all/3_videomae_3250.mp4"
    ],
    [
     "VideoREPA w/ V-JEPA",
-    "physics_iq/case0012_all/4_vjepa_5250.mp4"
+    "assets/videos/physics_iq/case0012_all/4_vjepa_5250.mp4"
    ],
    [
     "SoPhy (ours)",
-    "physics_iq/case0012_all/5_ours_runA_5750.mp4"
+    "assets/videos/physics_iq/case0012_all/5_ours_runA_5750.mp4"
    ]
   ],
   "main": "gt"
@@ -39,27 +39,27 @@ const VIDEO_DATA = [
   "videos": [
    [
     "Ground truth",
-    "physics_iq/case0023_all/0_gt.mp4"
+    "assets/videos/physics_iq/case0023_all/0_gt.mp4"
    ],
    [
     "Pre-trained",
-    "physics_iq/case0023_all/1_pretrained.mp4"
+    "assets/videos/physics_iq/case0023_all/1_pretrained.mp4"
    ],
    [
     "SFT",
-    "physics_iq/case0023_all/2_flowonly_3500.mp4"
+    "assets/videos/physics_iq/case0023_all/2_flowonly_3500.mp4"
    ],
    [
     "VideoREPA w/ VideoMAE",
-    "physics_iq/case0023_all/3_videomae_3250.mp4"
+    "assets/videos/physics_iq/case0023_all/3_videomae_3250.mp4"
    ],
    [
     "VideoREPA w/ V-JEPA",
-    "physics_iq/case0023_all/4_vjepa_5250.mp4"
+    "assets/videos/physics_iq/case0023_all/4_vjepa_5250.mp4"
    ],
    [
     "SoPhy (ours)",
-    "physics_iq/case0023_all/5_ours_runA_5750.mp4"
+    "assets/videos/physics_iq/case0023_all/5_ours_runA_5750.mp4"
    ]
   ]
  },
@@ -70,27 +70,27 @@ const VIDEO_DATA = [
   "videos": [
    [
     "Ground truth",
-    "physics_iq/case0099_all/0_gt.mp4"
+    "assets/videos/physics_iq/case0099_all/0_gt.mp4"
    ],
    [
     "Pre-trained",
-    "physics_iq/case0099_all/1_pretrained.mp4"
+    "assets/videos/physics_iq/case0099_all/1_pretrained.mp4"
    ],
    [
     "SFT",
-    "physics_iq/case0099_all/2_flowonly_3500.mp4"
+    "assets/videos/physics_iq/case0099_all/2_flowonly_3500.mp4"
    ],
    [
     "VideoREPA w/ VideoMAE",
-    "physics_iq/case0099_all/3_videomae_3250.mp4"
+    "assets/videos/physics_iq/case0099_all/3_videomae_3250.mp4"
    ],
    [
     "VideoREPA w/ V-JEPA",
-    "physics_iq/case0099_all/4_vjepa_5250.mp4"
+    "assets/videos/physics_iq/case0099_all/4_vjepa_5250.mp4"
    ],
    [
     "SoPhy (ours)",
-    "physics_iq/case0099_all/5_ours_runA_5750.mp4"
+    "assets/videos/physics_iq/case0099_all/5_ours_runA_5750.mp4"
    ]
   ]
  },
@@ -101,27 +101,27 @@ const VIDEO_DATA = [
   "videos": [
    [
     "Ground truth",
-    "physics_iq/case0101_all/0_gt.mp4"
+    "assets/videos/physics_iq/case0101_all/0_gt.mp4"
    ],
    [
     "Pre-trained",
-    "physics_iq/case0101_all/1_pretrained.mp4"
+    "assets/videos/physics_iq/case0101_all/1_pretrained.mp4"
    ],
    [
     "SFT",
-    "physics_iq/case0101_all/2_flowonly_3500.mp4"
+    "assets/videos/physics_iq/case0101_all/2_flowonly_3500.mp4"
    ],
    [
     "VideoREPA w/ VideoMAE",
-    "physics_iq/case0101_all/3_videomae_3250.mp4"
+    "assets/videos/physics_iq/case0101_all/3_videomae_3250.mp4"
    ],
    [
     "VideoREPA w/ V-JEPA",
-    "physics_iq/case0101_all/4_vjepa_5250.mp4"
+    "assets/videos/physics_iq/case0101_all/4_vjepa_5250.mp4"
    ],
    [
     "SoPhy (ours)",
-    "physics_iq/case0101_all/5_ours_runA_5750.mp4"
+    "assets/videos/physics_iq/case0101_all/5_ours_runA_5750.mp4"
    ]
   ]
  },
@@ -132,27 +132,27 @@ const VIDEO_DATA = [
   "videos": [
    [
     "Ground truth",
-    "phyco/phyco_ball_drop_v2_01391_all/0_gt.mp4"
+    "assets/videos/phyco/phyco_ball_drop_v2_01391_all/0_gt.mp4"
    ],
    [
     "Pre-trained",
-    "phyco/phyco_ball_drop_v2_01391_all/1_pretrained.mp4"
+    "assets/videos/phyco/phyco_ball_drop_v2_01391_all/1_pretrained.mp4"
    ],
    [
     "SFT",
-    "phyco/phyco_ball_drop_v2_01391_all/2_flowonly_3500.mp4"
+    "assets/videos/phyco/phyco_ball_drop_v2_01391_all/2_flowonly_3500.mp4"
    ],
    [
     "VideoREPA w/ VideoMAE",
-    "phyco/phyco_ball_drop_v2_01391_all/3_videomae_3250.mp4"
+    "assets/videos/phyco/phyco_ball_drop_v2_01391_all/3_videomae_3250.mp4"
    ],
    [
     "VideoREPA w/ V-JEPA",
-    "phyco/phyco_ball_drop_v2_01391_all/4_vjepa_5250.mp4"
+    "assets/videos/phyco/phyco_ball_drop_v2_01391_all/4_vjepa_5250.mp4"
    ],
    [
     "SoPhy (ours)",
-    "phyco/phyco_ball_drop_v2_01391_all/5_ours_runA_5750.mp4"
+    "assets/videos/phyco/phyco_ball_drop_v2_01391_all/5_ours_runA_5750.mp4"
    ]
   ]
  },
@@ -163,27 +163,27 @@ const VIDEO_DATA = [
   "videos": [
    [
     "Ground truth",
-    "phyco/phyco_ball_drop_v2_02114_all/0_gt.mp4"
+    "assets/videos/phyco/phyco_ball_drop_v2_02114_all/0_gt.mp4"
    ],
    [
     "Pre-trained",
-    "phyco/phyco_ball_drop_v2_02114_all/1_pretrained.mp4"
+    "assets/videos/phyco/phyco_ball_drop_v2_02114_all/1_pretrained.mp4"
    ],
    [
     "SFT",
-    "phyco/phyco_ball_drop_v2_02114_all/2_flowonly_3500.mp4"
+    "assets/videos/phyco/phyco_ball_drop_v2_02114_all/2_flowonly_3500.mp4"
    ],
    [
     "VideoREPA w/ VideoMAE",
-    "phyco/phyco_ball_drop_v2_02114_all/3_videomae_3250.mp4"
+    "assets/videos/phyco/phyco_ball_drop_v2_02114_all/3_videomae_3250.mp4"
    ],
    [
     "VideoREPA w/ V-JEPA",
-    "phyco/phyco_ball_drop_v2_02114_all/4_vjepa_5250.mp4"
+    "assets/videos/phyco/phyco_ball_drop_v2_02114_all/4_vjepa_5250.mp4"
    ],
    [
     "SoPhy (ours)",
-    "phyco/phyco_ball_drop_v2_02114_all/5_ours_runA_5750.mp4"
+    "assets/videos/phyco/phyco_ball_drop_v2_02114_all/5_ours_runA_5750.mp4"
    ]
   ]
  },
@@ -194,27 +194,27 @@ const VIDEO_DATA = [
   "videos": [
    [
     "Ground truth",
-    "phyco/phyco_ball_drop_v3_05781_all/0_gt.mp4"
+    "assets/videos/phyco/phyco_ball_drop_v3_05781_all/0_gt.mp4"
    ],
    [
     "Pre-trained",
-    "phyco/phyco_ball_drop_v3_05781_all/1_pretrained.mp4"
+    "assets/videos/phyco/phyco_ball_drop_v3_05781_all/1_pretrained.mp4"
    ],
    [
     "SFT",
-    "phyco/phyco_ball_drop_v3_05781_all/2_flowonly_3500.mp4"
+    "assets/videos/phyco/phyco_ball_drop_v3_05781_all/2_flowonly_3500.mp4"
    ],
    [
     "VideoREPA w/ VideoMAE",
-    "phyco/phyco_ball_drop_v3_05781_all/3_videomae_3250.mp4"
+    "assets/videos/phyco/phyco_ball_drop_v3_05781_all/3_videomae_3250.mp4"
    ],
    [
     "VideoREPA w/ V-JEPA",
-    "phyco/phyco_ball_drop_v3_05781_all/4_vjepa_5250.mp4"
+    "assets/videos/phyco/phyco_ball_drop_v3_05781_all/4_vjepa_5250.mp4"
    ],
    [
     "SoPhy (ours)",
-    "phyco/phyco_ball_drop_v3_05781_all/5_ours_runA_5750.mp4"
+    "assets/videos/phyco/phyco_ball_drop_v3_05781_all/5_ours_runA_5750.mp4"
    ]
   ],
   "main": "gt"
@@ -226,27 +226,27 @@ const VIDEO_DATA = [
   "videos": [
    [
     "Ground truth",
-    "phyco/phyco_friction_slide_flat_v2_02492_all/0_gt.mp4"
+    "assets/videos/phyco/phyco_friction_slide_flat_v2_02492_all/0_gt.mp4"
    ],
    [
     "Pre-trained",
-    "phyco/phyco_friction_slide_flat_v2_02492_all/1_pretrained.mp4"
+    "assets/videos/phyco/phyco_friction_slide_flat_v2_02492_all/1_pretrained.mp4"
    ],
    [
     "SFT",
-    "phyco/phyco_friction_slide_flat_v2_02492_all/2_flowonly_3500.mp4"
+    "assets/videos/phyco/phyco_friction_slide_flat_v2_02492_all/2_flowonly_3500.mp4"
    ],
    [
     "VideoREPA w/ VideoMAE",
-    "phyco/phyco_friction_slide_flat_v2_02492_all/3_videomae_3250.mp4"
+    "assets/videos/phyco/phyco_friction_slide_flat_v2_02492_all/3_videomae_3250.mp4"
    ],
    [
     "VideoREPA w/ V-JEPA",
-    "phyco/phyco_friction_slide_flat_v2_02492_all/4_vjepa_5250.mp4"
+    "assets/videos/phyco/phyco_friction_slide_flat_v2_02492_all/4_vjepa_5250.mp4"
    ],
    [
     "SoPhy (ours)",
-    "phyco/phyco_friction_slide_flat_v2_02492_all/5_ours_runA_5750.mp4"
+    "assets/videos/phyco/phyco_friction_slide_flat_v2_02492_all/5_ours_runA_5750.mp4"
    ]
   ],
   "main": "gt"
@@ -258,23 +258,23 @@ const VIDEO_DATA = [
   "videos": [
    [
     "Pre-trained",
-    "stock_i2v/ink_in_water/pretrained.mp4"
+    "assets/videos/real_world/ink_in_water/pretrained.mp4"
    ],
    [
     "SFT",
-    "stock_i2v/ink_in_water/flow_only.mp4"
+    "assets/videos/real_world/ink_in_water/flow_only.mp4"
    ],
    [
     "VideoREPA w/ VideoMAE",
-    "stock_i2v/ink_in_water/videomae.mp4"
+    "assets/videos/real_world/ink_in_water/videomae.mp4"
    ],
    [
     "VideoREPA w/ V-JEPA",
-    "stock_i2v/ink_in_water/vjepa.mp4"
+    "assets/videos/real_world/ink_in_water/vjepa.mp4"
    ],
    [
     "SoPhy (ours)",
-    "stock_i2v/ink_in_water/ours.mp4"
+    "assets/videos/real_world/ink_in_water/ours.mp4"
    ]
   ],
   "main": "real"
@@ -286,23 +286,23 @@ const VIDEO_DATA = [
   "videos": [
    [
     "Pre-trained",
-    "stock_i2v/stock_box_jump/cosmos_pretrained.mp4"
+    "assets/videos/real_world/box_jump/cosmos_pretrained.mp4"
    ],
    [
     "SFT",
-    "stock_i2v/stock_box_jump/flow_only.mp4"
+    "assets/videos/real_world/box_jump/flow_only.mp4"
    ],
    [
     "VideoREPA w/ VideoMAE",
-    "stock_i2v/stock_box_jump/videomae.mp4"
+    "assets/videos/real_world/box_jump/videomae.mp4"
    ],
    [
     "VideoREPA w/ V-JEPA",
-    "stock_i2v/stock_box_jump/vjepa.mp4"
+    "assets/videos/real_world/box_jump/vjepa.mp4"
    ],
    [
     "SoPhy (ours)",
-    "stock_i2v/stock_box_jump/ours_runA.mp4"
+    "assets/videos/real_world/box_jump/ours_runA.mp4"
    ]
   ]
  },
@@ -313,23 +313,23 @@ const VIDEO_DATA = [
   "videos": [
    [
     "Pre-trained",
-    "stock_i2v/water_sloshing/pretrained.mp4"
+    "assets/videos/real_world/water_sloshing/pretrained.mp4"
    ],
    [
     "SFT",
-    "stock_i2v/water_sloshing/flow_only.mp4"
+    "assets/videos/real_world/water_sloshing/flow_only.mp4"
    ],
    [
     "VideoREPA w/ VideoMAE",
-    "stock_i2v/water_sloshing/videomae.mp4"
+    "assets/videos/real_world/water_sloshing/videomae.mp4"
    ],
    [
     "VideoREPA w/ V-JEPA",
-    "stock_i2v/water_sloshing/vjepa.mp4"
+    "assets/videos/real_world/water_sloshing/vjepa.mp4"
    ],
    [
     "SoPhy (ours)",
-    "stock_i2v/water_sloshing/ours.mp4"
+    "assets/videos/real_world/water_sloshing/ours.mp4"
    ]
   ],
   "main": "real"
@@ -341,23 +341,23 @@ const VIDEO_DATA = [
   "videos": [
    [
     "Pre-trained",
-    "stock_i2v/wind_turbine/pretrained.mp4"
+    "assets/videos/real_world/wind_turbine/pretrained.mp4"
    ],
    [
     "SFT",
-    "stock_i2v/wind_turbine/flow_only.mp4"
+    "assets/videos/real_world/wind_turbine/flow_only.mp4"
    ],
    [
     "VideoREPA w/ VideoMAE",
-    "stock_i2v/wind_turbine/videomae.mp4"
+    "assets/videos/real_world/wind_turbine/videomae.mp4"
    ],
    [
     "VideoREPA w/ V-JEPA",
-    "stock_i2v/wind_turbine/vjepa.mp4"
+    "assets/videos/real_world/wind_turbine/vjepa.mp4"
    ],
    [
     "SoPhy (ours)",
-    "stock_i2v/wind_turbine/ours.mp4"
+    "assets/videos/real_world/wind_turbine/ours.mp4"
    ]
   ],
   "main": "real"
@@ -369,15 +369,15 @@ const VIDEO_DATA = [
   "videos": [
    [
     "Pre-trained",
-    "videophy1/vp1_020/1_pretrained.mp4"
+    "assets/videos/videophy1/vp1_020/1_pretrained.mp4"
    ],
    [
     "VideoREPA w/ V-JEPA",
-    "videophy1/vp1_020/4_vjepa.mp4"
+    "assets/videos/videophy1/vp1_020/4_vjepa.mp4"
    ],
    [
     "SoPhy (ours)",
-    "videophy1/vp1_020/5_ours_lam0.4_5000.mp4"
+    "assets/videos/videophy1/vp1_020/5_ours_lam0.4_5000.mp4"
    ]
   ]
  },
@@ -388,15 +388,15 @@ const VIDEO_DATA = [
   "videos": [
    [
     "Pre-trained",
-    "videophy1/vp1_220_all/1_pretrained.mp4"
+    "assets/videos/videophy1/vp1_220_all/1_pretrained.mp4"
    ],
    [
     "VideoREPA w/ V-JEPA",
-    "videophy1/vp1_220_all/2_vjepa.mp4"
+    "assets/videos/videophy1/vp1_220_all/2_vjepa.mp4"
    ],
    [
     "SoPhy (ours)",
-    "videophy1/vp1_220_all/3_ours.mp4"
+    "assets/videos/videophy1/vp1_220_all/3_ours.mp4"
    ]
   ]
  },
@@ -407,15 +407,15 @@ const VIDEO_DATA = [
   "videos": [
    [
     "Pre-trained",
-    "videophy1/vp1_182_all/1_pretrained.mp4"
+    "assets/videos/videophy1/vp1_182_all/1_pretrained.mp4"
    ],
    [
     "VideoREPA w/ V-JEPA",
-    "videophy1/vp1_182_all/2_vjepa.mp4"
+    "assets/videos/videophy1/vp1_182_all/2_vjepa.mp4"
    ],
    [
     "SoPhy (ours)",
-    "videophy1/vp1_182_all/3_ours.mp4"
+    "assets/videos/videophy1/vp1_182_all/3_ours.mp4"
    ]
   ]
  },
@@ -426,15 +426,15 @@ const VIDEO_DATA = [
   "videos": [
    [
     "Pre-trained",
-    "videophy1/vp1_169_all/1_pretrained.mp4"
+    "assets/videos/videophy1/vp1_169_all/1_pretrained.mp4"
    ],
    [
     "VideoREPA w/ V-JEPA",
-    "videophy1/vp1_169_all/2_vjepa.mp4"
+    "assets/videos/videophy1/vp1_169_all/2_vjepa.mp4"
    ],
    [
     "SoPhy (ours)",
-    "videophy1/vp1_169_all/3_ours.mp4"
+    "assets/videos/videophy1/vp1_169_all/3_ours.mp4"
    ]
   ]
  },
@@ -445,15 +445,15 @@ const VIDEO_DATA = [
   "videos": [
    [
     "Pre-trained",
-    "videophy2/vp2t_457_all/1_pretrained.mp4"
+    "assets/videos/videophy2/vp2t_457_all/1_pretrained.mp4"
    ],
    [
     "VideoREPA w/ V-JEPA",
-    "videophy2/vp2t_457_all/2_vjepa.mp4"
+    "assets/videos/videophy2/vp2t_457_all/2_vjepa.mp4"
    ],
    [
     "SoPhy (ours)",
-    "videophy2/vp2t_457_all/3_ours.mp4"
+    "assets/videos/videophy2/vp2t_457_all/3_ours.mp4"
    ]
   ]
  },
@@ -464,15 +464,15 @@ const VIDEO_DATA = [
   "videos": [
    [
     "Pre-trained",
-    "videophy2/vp2t_169_all/1_pretrained.mp4"
+    "assets/videos/videophy2/vp2t_169_all/1_pretrained.mp4"
    ],
    [
     "VideoREPA w/ V-JEPA",
-    "videophy2/vp2t_169_all/2_vjepa.mp4"
+    "assets/videos/videophy2/vp2t_169_all/2_vjepa.mp4"
    ],
    [
     "SoPhy (ours)",
-    "videophy2/vp2t_169_all/3_ours.mp4"
+    "assets/videos/videophy2/vp2t_169_all/3_ours.mp4"
    ]
   ]
  },
@@ -483,15 +483,15 @@ const VIDEO_DATA = [
   "videos": [
    [
     "Pre-trained",
-    "videophy2/vp2t_348_all/1_pretrained.mp4"
+    "assets/videos/videophy2/vp2t_348_all/1_pretrained.mp4"
    ],
    [
     "VideoREPA w/ V-JEPA",
-    "videophy2/vp2t_348_all/2_vjepa.mp4"
+    "assets/videos/videophy2/vp2t_348_all/2_vjepa.mp4"
    ],
    [
     "SoPhy (ours)",
-    "videophy2/vp2t_348_all/3_ours.mp4"
+    "assets/videos/videophy2/vp2t_348_all/3_ours.mp4"
    ]
   ]
  },
@@ -502,15 +502,15 @@ const VIDEO_DATA = [
   "videos": [
    [
     "Pre-trained",
-    "videophy2/vp2t_111_all/1_pretrained.mp4"
+    "assets/videos/videophy2/vp2t_111_all/1_pretrained.mp4"
    ],
    [
     "VideoREPA w/ V-JEPA",
-    "videophy2/vp2t_111_all/2_vjepa.mp4"
+    "assets/videos/videophy2/vp2t_111_all/2_vjepa.mp4"
    ],
    [
     "SoPhy (ours)",
-    "videophy2/vp2t_111_all/3_ours.mp4"
+    "assets/videos/videophy2/vp2t_111_all/3_ours.mp4"
    ]
   ]
  },
@@ -521,15 +521,15 @@ const VIDEO_DATA = [
   "videos": [
    [
     "Pre-trained",
-    "t2v/demo2_003_all/1_pretrained.mp4"
+    "assets/videos/t2v/demo2_003_all/1_pretrained.mp4"
    ],
    [
     "VideoREPA w/ V-JEPA",
-    "t2v/demo2_003_all/2_vjepa.mp4"
+    "assets/videos/t2v/demo2_003_all/2_vjepa.mp4"
    ],
    [
     "SoPhy (ours)",
-    "t2v/demo2_003_all/3_ours.mp4"
+    "assets/videos/t2v/demo2_003_all/3_ours.mp4"
    ]
   ]
  },
@@ -540,15 +540,15 @@ const VIDEO_DATA = [
   "videos": [
    [
     "Pre-trained",
-    "t2v/demo2_006_all/1_pretrained_s3.mp4"
+    "assets/videos/t2v/demo2_006_all/1_pretrained_s3.mp4"
    ],
    [
     "VideoREPA w/ V-JEPA",
-    "t2v/demo2_006_all/2_vjepa.mp4"
+    "assets/videos/t2v/demo2_006_all/2_vjepa.mp4"
    ],
    [
     "SoPhy (ours)",
-    "t2v/demo2_006_all/3_ours.mp4"
+    "assets/videos/t2v/demo2_006_all/3_ours.mp4"
    ]
   ],
   "main": "t2v"
@@ -560,15 +560,15 @@ const VIDEO_DATA = [
   "videos": [
    [
     "Pre-trained",
-    "t2v/demo2_001_all/1_pretrained_s7.mp4"
+    "assets/videos/t2v/demo2_001_all/1_pretrained_s7.mp4"
    ],
    [
     "VideoREPA w/ V-JEPA",
-    "t2v/demo2_001_all/2_vjepa.mp4"
+    "assets/videos/t2v/demo2_001_all/2_vjepa.mp4"
    ],
    [
     "SoPhy (ours)",
-    "t2v/demo2_001_all/demo2_001_s2.mp4"
+    "assets/videos/t2v/demo2_001_all/demo2_001_s2.mp4"
    ]
   ],
   "main": "t2v"
@@ -580,15 +580,15 @@ const VIDEO_DATA = [
   "videos": [
    [
     "Pre-trained",
-    "t2v/demo6_glass_all/demo6_glass_s7.mp4"
+    "assets/videos/t2v/demo6_glass_all/demo6_glass_s7.mp4"
    ],
    [
     "VideoREPA w/ V-JEPA",
-    "t2v/demo6_glass_all/vjepa_s0.mp4"
+    "assets/videos/t2v/demo6_glass_all/vjepa_s0.mp4"
    ],
    [
     "SoPhy (ours)",
-    "t2v/demo6_glass_all/demo6_glass_s6.mp4"
+    "assets/videos/t2v/demo6_glass_all/demo6_glass_s6.mp4"
    ]
   ],
   "main": "t2v"

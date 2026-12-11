@@ -11,11 +11,36 @@
     return node;
   }
 
+  // All videos of a row are played as one group: they start together, are kept
+  // aligned to the first video, and restart together once every video has ended.
+  const vids = row => [...row.querySelectorAll('video')];
+  const DRIFT = 0.1; // seconds a video may lag/lead the first video before it is re-aligned
+
+  function playRow(row) {
+    if (row.dataset.paused || !row.dataset.visible) return;
+    vids(row).forEach(v => { if (!v.ended) v.play().catch(() => {}); });
+  }
+
+  function restartRow(row) {
+    vids(row).forEach(v => { v.currentTime = 0; });
+    playRow(row);
+  }
+
+  function sync(row) {
+    const [lead, ...rest] = vids(row);
+    if (!lead || lead.paused || lead.seeking) return;
+    rest.forEach(v => {
+      if (v.ended || v.seeking || lead.currentTime >= v.duration) return;
+      if (Math.abs(v.currentTime - lead.currentTime) > DRIFT) v.currentTime = lead.currentTime;
+    });
+  }
+
+  // Watch the whole row, so all its videos start at the same moment.
   const observer = new IntersectionObserver(entries => entries.forEach(e => {
-    const v = e.target;
-    v.dataset.visible = e.isIntersecting ? '1' : '';
-    if (e.isIntersecting && !v.closest('.vc-row').dataset.paused) v.play().catch(() => {});
-    else v.pause();
+    const row = e.target;
+    row.dataset.visible = e.isIntersecting ? '1' : '';
+    if (e.isIntersecting) playRow(row);
+    else vids(row).forEach(v => v.pause());
   }), { rootMargin: '150px' });
 
   function makeRow(item) {
@@ -30,25 +55,23 @@
     item.videos.forEach(([label, src]) => {
       const fig = el('figure', label.includes('ours') ? 'vc-tile ours' : 'vc-tile');
       const v = document.createElement('video');
-      v.muted = true; v.loop = true; v.playsInline = true; v.preload = 'metadata';
+      v.muted = true; v.loop = false; v.playsInline = true; v.preload = 'metadata';
       v.addEventListener('error', () => v.replaceWith(el('div', 'vc-missing', 'Video not found: ' + src)));
+      v.addEventListener('ended', () => { if (vids(row).every(x => x.ended)) restartRow(row); });
+      v.addEventListener('timeupdate', () => { if (v === vids(row)[0]) sync(row); });
       v.src = src;
       fig.append(v, el('figcaption', '', label));
       grid.append(fig);
-      observer.observe(v);
     });
     row.append(grid);
+    observer.observe(row);
     return row;
   }
 
   function act(row, action) {
-    if (action === 'pause') row.dataset.paused = '1';
-    if (action === 'play') row.dataset.paused = '';
-    row.querySelectorAll('video').forEach(v => {
-      if (action === 'pause') v.pause();
-      if (action === 'reset') v.currentTime = 0;
-      if (!row.dataset.paused && v.dataset.visible) v.play().catch(() => {});
-    });
+    if (action === 'pause') { row.dataset.paused = '1'; vids(row).forEach(v => v.pause()); }
+    if (action === 'play') { row.dataset.paused = ''; playRow(row); }
+    if (action === 'reset') restartRow(row);
   }
 
 
